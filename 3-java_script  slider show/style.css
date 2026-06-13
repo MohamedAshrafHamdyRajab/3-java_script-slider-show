@@ -1,0 +1,49 @@
+.slider_image
+{
+	width:80%;
+	height:400px;
+	margin:1% auto;
+	border:2px solid black;
+}
+.slider_image img
+{
+	width:100%;
+	height:400px;
+	transition: all ease 1s 0s;
+}
+.slider_buttons
+{
+	width:80%;
+	margin:4% auto;
+	overflow: hidden;
+	background-color:#428253;
+	transition:all ease 1s 0s;
+}
+.slider_buttons:hover
+{
+	background-color:#60167d;
+}
+.slider_buttons button
+{
+	width:20%;
+	height:50px;
+	margin-top:2%;
+	margin-bottom:2%;
+	border:0;
+	transition: all ease 1s 0s;
+}
+.slider_buttons button:hover
+{
+	width:40%;
+	font-size:20px;
+}
+.slider_buttons #next
+{
+	float:left;
+	margin-left:10%;
+}
+.slider_buttons #prev
+{
+	float: right;
+    margin-right:10%;
+}
